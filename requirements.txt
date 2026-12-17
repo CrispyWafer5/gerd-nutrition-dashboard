@@ -1,0 +1,6 @@
+streamlit
+polars
+pandas
+openpyxl
+plotly
+requests

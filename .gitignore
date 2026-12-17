@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.vscode/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+data/private/
+~$*.xlsx
+data/personal_rules.json
+data/personal_rules.json
